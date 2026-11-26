@@ -5,16 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — ClaimIt Fly</title>
   <link rel="icon" href="logo.jpg" type="image/jpeg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <meta name="description" content="How ClaimIt Fly handles your data: claims stay on your iPhone, personal details are encrypted, and optional iCloud sync uses your own private iCloud." />
+  <link rel="apple-touch-icon" href="logo.jpg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ClaimIt Fly" />
+  <meta property="og:title" content="Privacy Policy — ClaimIt Fly" />
+  <meta property="og:description" content="How ClaimIt Fly handles your data: claims stay on your iPhone, personal details are encrypted, and optional iCloud sync uses your own private iCloud." />
+  <meta property="og:url" content="https://shiftdesk.github.io/ClaimIt/privacy.html" />
+  <meta property="og:image" content="https://shiftdesk.github.io/ClaimIt/logo.jpg" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="canonical" href="https://shiftdesk.github.io/ClaimIt/privacy.html" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
       --blue: #1A6FD4; --blue-dark: #1A3A6B; --blue-light: #E3EFFF;
-      --bg: #F7FBFF; --dark: #202A36; --muted: #6B8AB0;
+      --bg: #F7FBFF; --dark: #202A36; --muted: #4F6B8F;
     }
-    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--dark); line-height: 1.7; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--dark); line-height: 1.7; }
 
     nav {
       position: sticky; top: 0; z-index: 100;
@@ -85,6 +92,7 @@
     footer a { color: var(--muted); font-size: 0.85rem; text-decoration: none; margin: 0 1rem; }
     footer a:hover { color: var(--blue); }
     .footer-copy { color: var(--muted); font-size: 0.8rem; margin-top: 0.75rem; }
+    .section p + p { margin-top: 0.75rem; }
   </style>
 </head>
 <body>
@@ -101,58 +109,69 @@
 
 <div class="page-hero">
   <h1>Privacy Policy</h1>
-  <p>Last updated: September 2026</p>
+  <p>Last updated: November 2026</p>
 </div>
 
 <div class="content">
 
   <div class="highlight">
-    <p>ClaimIt Fly is built on a simple principle: your data is yours. Everything you enter stays on your iPhone. We do not operate servers that store your personal information, and we never share or sell your data.</p>
+    <p>ClaimIt Fly is built on a simple principle: your data is yours. We do not run servers that store your personal information, we do not use ads or tracking, and we never share or sell your data. ClaimIt Fly is made by chmays.app.</p>
   </div>
 
   <div class="section">
-    <h2><span class="num">1</span> Data We Collect</h2>
-    <p>ClaimIt Fly collects only the information you choose to provide: your name, email address, postal address, phone number, and flight details. This information is entered voluntarily in the Settings screen and is used solely to generate compensation claim letters. We do not collect this data — it never leaves your device.</p>
+    <h2><span class="num">1</span> Data You Enter</h2>
+    <p>ClaimIt Fly only uses information you choose to enter: your name, email address, postal address, phone number and country; flight and baggage details; expenses you add (such as meals or a hotel); and photos you attach, such as receipts, boarding passes and booking confirmations.</p>
+    <p>This information is used only to check your eligibility and to create claim letters and PDFs inside the app. We (chmays.app) never receive it.</p>
   </div>
 
   <div class="section">
-    <h2><span class="num">2</span> How We Use Your Data</h2>
-    <p>Your personal details are used exclusively to populate the claim letters you generate within the app. These letters are addressed to airlines and national authorities. We do not transmit, process, or store your data on any external server. All letter generation happens entirely on your device.</p>
+    <h2><span class="num">2</span> Boarding Pass Scanning</h2>
+    <p>When you scan a boarding pass with the camera or pick a screenshot, the barcode is read entirely on your iPhone using Apple's built-in tools. The image is not saved or uploaded — only the flight details read from the barcode are filled into the form.</p>
   </div>
 
   <div class="section">
-    <h2><span class="num">3</span> Data Storage</h2>
-    <p>All data entered in ClaimIt Fly is stored locally on your iPhone using Apple's SwiftData framework. This includes your personal details, flight claim records, generated letters, and any attached photos. This data is protected by iOS device encryption and is only accessible when your device is unlocked.</p>
+    <h2><span class="num">3</span> Where Your Data Is Stored</h2>
+    <p><strong>On your iPhone:</strong> your claims, letters, expenses and attached photos are stored on your device using Apple's SwiftData framework, protected by iOS device encryption.</p>
+    <p><strong>In the iPhone Keychain:</strong> your name, email, phone number, address and country are stored encrypted in the iPhone Keychain. They are not included in iCloud sync.</p>
+    <p><strong>In your own iCloud (optional, Pro):</strong> if you have ClaimIt Pro and are signed in to iCloud, your claims, expenses and attached photos are also stored in your private iCloud database using Apple's CloudKit, so they are backed up and available on your other devices. This data sits in your own iCloud account. Apple stores it under its own privacy terms, and we cannot access it.</p>
   </div>
 
   <div class="section">
     <h2><span class="num">4</span> In-App Purchases</h2>
-    <p>ClaimIt Fly Pro is available as a one-time in-app purchase processed entirely by Apple. We do not receive or store your payment information. Purchase history and entitlements are managed by Apple's StoreKit framework. For payment-related questions, please contact Apple Support.</p>
+    <p>ClaimIt Pro is a one-time in-app purchase processed entirely by Apple. We do not receive or store your payment information. Purchases are managed by Apple's StoreKit framework. For payment questions, please contact Apple Support.</p>
   </div>
 
   <div class="section">
     <h2><span class="num">5</span> Notifications</h2>
-    <p>If you grant permission, ClaimIt Fly sends local push notifications to remind you of claim deadlines (at 7, 14, and 21 days after sending a letter). These notifications are generated entirely on your device. No notification data is transmitted to any external service.</p>
+    <p>If you allow notifications, ClaimIt Fly sends local reminders 7, 14 and 21 days after you mark a letter as sent. These reminders are created on your device. No notification data is sent to us or any other service.</p>
   </div>
 
   <div class="section">
     <h2><span class="num">6</span> Third-Party Services</h2>
-    <p>ClaimIt Fly does not use analytics SDKs, advertising frameworks, crash reporting services, or tracking technologies. We do not integrate with any third-party data processors. The app does not make network requests except to process in-app purchases through Apple's servers.</p>
+    <p>ClaimIt Fly does not use analytics, advertising, crash reporting or tracking tools, and does not share data with any third party. The only network connections the app makes are to Apple: to process in-app purchases and, if you use iCloud sync, to sync with your own iCloud.</p>
+    <p>When you send a letter by email or share a PDF, it is sent by the app you choose (for example Mail), and that app's own privacy terms apply.</p>
   </div>
 
   <div class="section">
-    <h2><span class="num">7</span> Your Rights</h2>
-    <p>You can delete all your data at any time by deleting the app from your iPhone. You can modify or remove your personal details at any time in the Settings screen within the app. Since all data is stored locally, deleting the app permanently removes all associated data from your device.</p>
+    <h2><span class="num">7</span> Your Choices and Deleting Your Data</h2>
+    <p>You can change or remove your personal details at any time in the Settings screen. You can delete a claim by swiping it to the left — this also deletes its expenses and photos.</p>
+    <p>Deleting the app removes the data stored on your iPhone. To remove data stored in iCloud, open iPhone Settings → your name → iCloud → Manage Storage (or Manage Account Storage), choose ClaimIt Fly and delete its data. To clear your personal details from the Keychain, empty the fields in Settings before deleting the app.</p>
+    <p>If you live in the EU/EEA or the UK, you have rights under the GDPR. Because we do not hold your personal data, most requests can be handled directly in the app. If you have any question, contact us below.</p>
   </div>
 
   <div class="section">
-    <h2><span class="num">8</span> Children's Privacy</h2>
-    <p>ClaimIt Fly is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has provided personal information through the app, please contact us so we can assist.</p>
+    <h2><span class="num">8</span> Our Website</h2>
+    <p>This website does not use cookies, analytics or tracking, and does not load fonts or other content from third parties. It is hosted on GitHub Pages, which may log basic technical data such as IP addresses for security, under GitHub's own privacy statement.</p>
   </div>
 
   <div class="section">
-    <h2><span class="num">9</span> Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. Any changes will be reflected with an updated date at the top of this page. We encourage you to review this policy periodically. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+    <h2><span class="num">9</span> Children's Privacy</h2>
+    <p>ClaimIt Fly is not directed at children under 13. We do not knowingly collect personal information from children. If you believe a child has entered personal information, please contact us.</p>
+  </div>
+
+  <div class="section">
+    <h2><span class="num">10</span> Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Changes will be shown with a new date at the top of this page.</p>
   </div>
 
   <div class="contact-box">
@@ -166,7 +185,7 @@
   <a href="index.html">Home</a>
   <a href="privacy.html">Privacy</a>
   <a href="terms.html">Terms</a>
-  <div class="footer-copy">2026 ClaimIt Fly · chmays.app</div>
+  <div class="footer-copy">© 2026 ClaimIt Fly · chmays.app</div>
 </footer>
 
 </body>

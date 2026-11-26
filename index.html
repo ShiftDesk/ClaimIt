@@ -4,11 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ClaimIt Fly — Flight Delay Compensation</title>
-  <meta name="description" content="Was your flight delayed, cancelled or overbooked? ClaimIt Fly checks your eligibility and generates a professional claim letter in seconds." />
+  <meta name="description" content="Flight delayed, cancelled or overbooked? Scan your boarding pass, see what you're owed (up to €600) and send a claim letter yourself. No commission." />
   <link rel="icon" href="logo.jpg" type="image/jpeg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="apple-touch-icon" href="logo.jpg" />
+  <meta name="theme-color" content="#F7FBFF" />
+  <meta name="apple-itunes-app" content="app-id=6808767003" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ClaimIt Fly" />
+  <meta property="og:title" content="ClaimIt Fly — Claim up to €600 for delayed flights" />
+  <meta property="og:description" content="Flight delayed, cancelled or overbooked? Scan your boarding pass, see what you're owed (up to €600) and send a claim letter yourself. No commission." />
+  <meta property="og:url" content="https://shiftdesk.github.io/ClaimIt/" />
+  <meta property="og:image" content="https://shiftdesk.github.io/ClaimIt/logo.jpg" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="canonical" href="https://shiftdesk.github.io/ClaimIt/" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -18,14 +26,14 @@
       --blue-light: #E3EFFF;
       --bg:         #F7FBFF;
       --dark:       #202A36;
-      --muted:      #6B8AB0;
+      --muted:      #4F6B8F;
       --success:    #1A7A4A;
     }
 
     html { scroll-behavior: smooth; }
 
     body {
-      font-family: 'Inter', sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
       background: var(--bg);
       color: var(--dark);
       line-height: 1.6;
@@ -669,7 +677,7 @@
       <li><a href="terms.html">Terms</a></li>
       <li><a href="#download" class="nav-cta">Download</a></li>
     </ul>
-    <button class="hamburger" id="hamburger" aria-label="Menu">
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -693,7 +701,7 @@
     <span class="line2">Compensated.</span>
   </h1>
   <p class="hero-sub fade-up delay-2">
-    Airlines owe you up to EUR 600 when your flight is delayed, cancelled, or overboarded. ClaimIt Fly makes sure you collect.
+    Airlines may owe you up to €600 when your flight is delayed, cancelled or overbooked — and up to about €1,880 for lost baggage. ClaimIt Fly helps you claim it yourself.
   </p>
   <div class="hero-buttons fade-up delay-3">
     <a href="#download" class="btn-primary">
@@ -703,15 +711,15 @@
   </div>
   <div class="hero-stats fade-up delay-4">
     <div class="stat">
-      <span class="stat-value">EUR 600</span>
+      <span class="stat-value">€600</span>
       <span class="stat-label">Max per passenger</span>
     </div>
     <div class="stat">
-      <span class="stat-value">4 laws</span>
+      <span class="stat-value">5 laws</span>
       <span class="stat-label">Regulations covered</span>
     </div>
     <div class="stat">
-      <span class="stat-value">77+</span>
+      <span class="stat-value">77</span>
       <span class="stat-label">Airlines in directory</span>
     </div>
     <div class="stat">
@@ -730,23 +738,23 @@
     <div class="steps">
       <div class="step">
         <div class="step-num">1</div>
-        <h3>Enter your flight</h3>
-        <p>Type your flight number, date, and route. ClaimIt Fly does the rest.</p>
+        <h3>Scan your boarding pass</h3>
+        <p>Scan the barcode or pick a screenshot. Flight, date, airports and booking reference fill in automatically — or type them in.</p>
       </div>
       <div class="step">
         <div class="step-num">2</div>
-        <h3>Check eligibility</h3>
-        <p>Instantly see if you qualify and your exact compensation amount — EUR 250, 400, or 600.</p>
+        <h3>See what you're owed</h3>
+        <p>Instantly see if you qualify and your exact amount, based on the real flight distance — €250, €400 or €600 (£220–£520 under UK261).</p>
       </div>
       <div class="step">
         <div class="step-num">3</div>
-        <h3>Generate your letter</h3>
-        <p>Pro generates a professional, legally-worded claim letter in your language ready to send.</p>
+        <h3>Send your letter</h3>
+        <p>Unlock Pro for a formal claim letter in 6 languages. Copy it, email it, or download a PDF with your receipts attached.</p>
       </div>
       <div class="step">
         <div class="step-num">4</div>
         <h3>Track &amp; escalate</h3>
-        <p>Monitor your claim. If the airline ignores you, escalate to the national authority with one tap.</p>
+        <p>Get reminders while you wait. If the airline ignores you, escalate to the national authority with a ready letter.</p>
       </div>
     </div>
   </div>
@@ -760,29 +768,44 @@
     <p class="section-sub">Free to check. Pro to claim.</p>
     <div class="features-grid">
       <div class="feature-card">
+        <span class="feature-icon">📷</span>
+        <h3>Boarding pass scanner</h3>
+        <p>Point your camera at the barcode or pick a screenshot from your airline app or Wallet. Everything fills in for you.</p>
+      </div>
+      <div class="feature-card">
         <span class="feature-icon">⚡</span>
         <h3>Instant eligibility check</h3>
-        <p>Know in seconds if your flight qualifies. Covers EU261, UK261, Canada APPR, and US DOT rules.</p>
+        <p>Know in seconds if your flight qualifies under EU261, UK261, Canada APPR or US DOT rules — using the real flight distance.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">⏳</span>
+        <h3>Claim deadline check</h3>
+        <p>See how long you have left to claim in your country, from 1 year in some countries to 6 years in others.</p>
       </div>
       <div class="feature-card">
         <span class="feature-icon">🧮</span>
         <h3>Compensation calculator</h3>
-        <p>Calculate exactly how much you are owed based on your route and disruption type.</p>
+        <p>Check any route before you even start a claim.</p>
       </div>
       <div class="feature-card">
         <span class="feature-icon">📄</span>
-        <h3>Claim letters <span class="pro-badge">PRO</span></h3>
-        <p>Professional, legally-worded letters in English, Danish, Arabic, French, German, and Spanish.</p>
+        <h3>Claim letters &amp; PDF <span class="pro-badge">PRO</span></h3>
+        <p>Formal letters in English, Danish, Arabic, French, German and Spanish. Copy, email or download as a PDF.</p>
       </div>
       <div class="feature-card">
-        <span class="feature-icon">✈️</span>
-        <h3>Airline directory <span class="pro-badge">PRO</span></h3>
-        <p>Direct claims email and phone for 77 airlines worldwide. No searching needed.</p>
+        <span class="feature-icon">🍽️</span>
+        <h3>Food, hotel &amp; taxi costs <span class="pro-badge">PRO</span></h3>
+        <p>Paid for meals or a hotel during the delay? Add your receipts and claim those costs back too.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">🧳</span>
+        <h3>Baggage claims <span class="pro-badge">PRO</span></h3>
+        <p>Lost, damaged or delayed bags — claim up to about €1,880 under the Montreal Convention.</p>
       </div>
       <div class="feature-card">
         <span class="feature-icon">👨‍👩‍👧‍👦</span>
         <h3>Family claims <span class="pro-badge">PRO</span></h3>
-        <p>Generate individual letters for every passenger on the same flight at once.</p>
+        <p>Separate letters for every passenger on the same flight — each one is owed the full amount.</p>
       </div>
       <div class="feature-card">
         <span class="feature-icon">🏛️</span>
@@ -790,19 +813,19 @@
         <p>If the airline ignores you, escalate to the right enforcement body with a ready letter.</p>
       </div>
       <div class="feature-card">
-        <span class="feature-icon">📎</span>
-        <h3>Document attachments <span class="pro-badge">PRO</span></h3>
-        <p>Attach boarding passes, booking confirmations, and evidence photos to your claim.</p>
+        <span class="feature-icon">✈️</span>
+        <h3>Airline directory <span class="pro-badge">PRO</span></h3>
+        <p>Claims email and contact details for 77 airlines. No searching needed.</p>
       </div>
       <div class="feature-card">
         <span class="feature-icon">🔔</span>
         <h3>Deadline reminders <span class="pro-badge">PRO</span></h3>
-        <p>Get notified at 7, 14, and 21 days if the airline hasn't responded.</p>
+        <p>Get notified at 7, 14 and 21 days if the airline hasn't replied.</p>
       </div>
       <div class="feature-card">
-        <span class="feature-icon">🔒</span>
-        <h3>100% private</h3>
-        <p>All data stays on your device. No accounts, no cloud, no data sharing. Ever.</p>
+        <span class="feature-icon">☁️</span>
+        <h3>iCloud sync &amp; backup <span class="pro-badge">PRO</span></h3>
+        <p>Your claims are backed up to your own private iCloud and synced across your devices.</p>
       </div>
     </div>
   </div>
@@ -813,34 +836,39 @@
   <div class="section-inner" style="text-align:center;">
     <p class="section-label">Pricing</p>
     <h2 class="section-title">Simple. One-time. Fair.</h2>
-    <p class="section-sub" style="margin:0 auto 3rem;">You could pay an agency 35% of your claim. Or pay EUR 4.99 once and keep everything.</p>
+    <p class="section-sub" style="margin:0 auto 3rem;">Claim companies keep up to 35% of your compensation. Or pay €4.99 once and keep every euro.</p>
     <div class="pricing-grid">
       <div class="price-card">
         <p class="plan-name">Free</p>
-        <p class="price-amount">EUR 0</p>
+        <p class="price-amount">€0</p>
         <p class="price-note">Forever free</p>
         <ul class="price-features">
-          <li>Eligibility check</li>
-          <li>Compensation amount</li>
-          <li>Regulation identified</li>
-          <li>Calculator</li>
-          <li>Claim status tracking</li>
+          <li>Boarding pass scanner</li>
+          <li>Eligibility check &amp; exact amount</li>
+          <li>Claim deadline check</li>
+          <li>Compensation calculator</li>
+          <li>Letter preview</li>
+          <li>Claim tracking</li>
         </ul>
         <a href="#download" class="btn-price">Download Free</a>
       </div>
       <div class="price-card featured">
         <p class="plan-name">Pro</p>
-        <p class="price-amount">EUR 4.99</p>
-        <p class="price-note">One-time · No subscription</p>
+        <p class="price-amount">€4.99</p>
+        <p class="price-note">One-time · No subscription · Price may vary by country</p>
         <ul class="price-features">
           <li>Everything in Free</li>
-          <li>Claim letters in 6 languages</li>
-          <li>Email airline directly</li>
-          <li>Airline directory (77 airlines)</li>
+          <li>Full claim letters + PDF</li>
+          <li>Food, hotel &amp; taxi costs</li>
+          <li>Unlimited flight claims</li>
+          <li>Baggage claims</li>
+          <li>Letters in 6 languages</li>
+          <li>Email airlines directly (77 airlines)</li>
           <li>Escalation letters</li>
           <li>Family &amp; group claims</li>
           <li>Document attachments</li>
           <li>Deadline reminders</li>
+          <li>iCloud sync &amp; backup</li>
         </ul>
         <a href="#download" class="btn-price">Unlock Pro</a>
       </div>
@@ -852,7 +880,7 @@
 <section class="regs">
   <div class="section-inner">
     <p class="section-label">Coverage</p>
-    <h2 class="section-title">4 passenger rights laws</h2>
+    <h2 class="section-title">5 passenger rights laws</h2>
     <p class="section-sub">ClaimIt Fly covers the world's major flight compensation regulations.</p>
     <div class="regs-grid">
       <div class="reg-card">
@@ -863,7 +891,7 @@
       <div class="reg-card">
         <span class="reg-flag">🇬🇧</span>
         <h3>UK261</h3>
-        <p>Flights departing UK airports after Brexit</p>
+        <p>Flights departing UK airports, plus UK and EU carrier arrivals into the UK</p>
       </div>
       <div class="reg-card">
         <span class="reg-flag">🇨🇦</span>
@@ -873,7 +901,12 @@
       <div class="reg-card">
         <span class="reg-flag">🇺🇸</span>
         <h3>US DOT Part 250</h3>
-        <p>Involuntary denied boarding compensation on US domestic routes</p>
+        <p>Compensation for involuntary denied boarding on flights departing the US</p>
+      </div>
+      <div class="reg-card">
+        <span class="reg-flag">🧳</span>
+        <h3>Montreal Convention</h3>
+        <p>Lost, damaged or delayed baggage on international flights</p>
       </div>
     </div>
   </div>
@@ -882,10 +915,10 @@
 <!-- PRIVACY CTA -->
 <section id="download" style="padding: 80px 2rem;">
   <div class="privacy-cta">
-    <h2>Your data never leaves your iPhone</h2>
-    <p>No sign-up. No cloud. No tracking. ClaimIt Fly stores everything locally using Apple SwiftData. Your name, address, and claim letters are yours alone.</p>
+    <h2>Private by design</h2>
+    <p>No sign-up. No ads. No tracking. Your claims stay on your iPhone, your personal details are encrypted in the iPhone Keychain, and boarding passes are read on your device. iCloud sync is optional and uses your own private iCloud.</p>
     <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
-      <a href="https://apps.apple.com" class="btn-primary">Download on the App Store</a>
+      <a href="https://apps.apple.com/app/id6808767003" class="btn-primary" target="_blank" rel="noopener">Download on the App Store</a>
       <a href="privacy.html" class="btn-secondary">Privacy Policy</a>
     </div>
   </div>
@@ -905,7 +938,7 @@
       <li><a href="privacy.html">Privacy</a></li>
       <li><a href="terms.html">Terms</a></li>
     </ul>
-    <p class="footer-copy">2026 ClaimIt Fly · chmays.app · <a href="mailto:support@chmays.app" style="color:var(--muted);text-decoration:none;">support@chmays.app</a></p>
+    <p class="footer-copy">© 2026 ClaimIt Fly · chmays.app · <a href="mailto:support@chmays.app" style="color:var(--muted);text-decoration:none;">support@chmays.app</a></p>
   </div>
 </footer>
 
@@ -913,11 +946,15 @@
   const hamburger = document.getElementById('hamburger');
   const mobileMenu = document.getElementById('mobileMenu');
   hamburger.addEventListener('click', () => {
-    mobileMenu.classList.toggle('open');
+    const open = mobileMenu.classList.toggle('open');
+    hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
   });
   // Close mobile menu on link click
   mobileMenu.querySelectorAll('a').forEach(a => {
-    a.addEventListener('click', () => mobileMenu.classList.remove('open'));
+    a.addEventListener('click', () => {
+      mobileMenu.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+    });
   });
 </script>
 </body>
